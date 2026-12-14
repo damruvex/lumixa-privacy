@@ -2,11 +2,11 @@
 
 - **Effective date** June 18, 2026
 - **Last updated** December 14, 2026
-- **Developer** NextFyn
+- **Developer** DAMRUVEX
 
 ## Introduction
 
-This Privacy Policy explains how NextFyn and the third-party services used by Lumixa handle information when you use the app. You can browse and use Lumixa without creating an account.
+This Privacy Policy explains how DAMRUVEX and the third-party services used by Lumixa handle information when you use the app. You can browse and use Lumixa without creating an account.
 
 ## Information Stored on Your Device
 
@@ -53,4 +53,4 @@ We will post updates on this page and revise the last updated date above.
 
 ## Contact Us
 
-For questions about this policy or how Lumixa handles information, contact NextFyn at [damruvex@gmail.com](mailto:damruvex@gmail.com).
+For questions about this policy or how Lumixa handles information, contact DAMRUVEX at [damruvex@gmail.com](mailto:damruvex@gmail.com).
